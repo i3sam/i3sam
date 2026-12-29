@@ -13,6 +13,9 @@
 
 ## Apps
 
+**[Cloudy](https://cloudy.essam.biz)**: A free voice assistant for your Mac. Say it, and your Mac does it.
+`Mac · Free · Open source` · [Get it](https://cloudy.essam.biz) · [Star it on GitHub](https://github.com/i3sam/Cloudy)
+
 **[OrbitDrop](https://orbitdrop.essam.biz)**: The one-move file converter for Windows. Convert, preview, lock and sort files right where they are.
 `Windows · Microsoft Store` · [Get it](https://apps.microsoft.com/detail/9NJQRMQLL2SZ?cid=github) · [Code](https://github.com/i3sam/OrbitDrop)
 
